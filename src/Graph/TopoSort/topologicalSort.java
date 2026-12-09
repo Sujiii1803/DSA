@@ -1,5 +1,5 @@
 
-package Graph.DFS;
+package Graph.TopoSort;
 
 import java.util.*;
 
