@@ -1,4 +1,4 @@
-package Graph.ShortestDistance;
+package Graph.ShortestDistance.Algorithms;
 
 public class floydWarshall {
     static final int INF = (int) 1e9;

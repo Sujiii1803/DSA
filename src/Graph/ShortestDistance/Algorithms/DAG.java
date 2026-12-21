@@ -1,4 +1,4 @@
-package Graph.ShortestDistance;
+package Graph.ShortestDistance.Algorithms;
 import java.util.*;
 
 public class DAG {

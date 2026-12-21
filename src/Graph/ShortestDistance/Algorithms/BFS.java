@@ -1,7 +1,7 @@
-package Graph.ShortestDistance;
+package Graph.ShortestDistance.Algorithms;
 import java.util.*;
 
-public class undirectedGraph {
+public class BFS {
         public int[] shortestPath(int V, int[][] edges, int src) {
 
             // 1. Build adjacency list

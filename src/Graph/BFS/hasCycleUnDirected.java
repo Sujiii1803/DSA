@@ -1,7 +1,7 @@
 package Graph.BFS;
 import java.util.*;
 
-public class hasCycleDirected {
+public class hasCycleUnDirected {
         public boolean isCycle(int V, int[][] edges) {
 
             List<List<Integer>> graph = new ArrayList<>();

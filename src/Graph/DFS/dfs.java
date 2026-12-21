@@ -24,19 +24,16 @@ public class dfs {
             List<Integer> result = new ArrayList<>();
 
             stack.push(start);
+            visited[start] = true;
 
             while (!stack.isEmpty()) {
+
                 int node = stack.pop();
-
-                if (visited[node]) {
-                    continue;
-                }
-
-                visited[node] = true;
                 result.add(node);
 
                 for (int neighbor : graph.get(node)) {
                     if (!visited[neighbor]) {
+                        visited[neighbor] = true;
                         stack.push(neighbor);
                     }
                 }
