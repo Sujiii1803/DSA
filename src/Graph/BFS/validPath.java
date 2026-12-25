@@ -1,4 +1,4 @@
-package Graph.Leetcode;
+package Graph.BFS;
 import java.util.*;
 
 //1971
