@@ -1,10 +1,8 @@
 package Graph.Leetcode;
 
-
-import java.util.ArrayDeque;
 import java.util.Queue;
 
-class Solution {
+class numberOfEnclaves {
     public int numEnclaves(int[][] grid) {
         int n = grid.length;
         int m = grid[0].length;

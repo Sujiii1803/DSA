@@ -1,4 +1,6 @@
-class Solution {
+package Graph.Leetcode;
+import java.util.*;
+class maxAreaOfIsland {
     public int maxAreaOfIsland(int[][] grid) {
         int maxArea = 0;
 
